@@ -1,0 +1,128 @@
+body{
+    background: linear-gradient(to right, #27d7ff, #5a63ff);
+    
+    margin: 20px;
+}
+
+
+
+.toppmeny{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.toppmeny a{
+    text-decoration: none;
+    color: white;
+    font-size: 35px;
+}
+
+
+
+
+.huvudinlägg{
+    display: grid;
+    grid-template-columns: 1fr 9fr;
+    background: gray;
+    padding: 20px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+
+.huvudinlägg img{
+    width: 1000px;
+    border-radius: 10px;
+}
+
+.inlägg-text{
+    color: white;
+    margin-top: 10px;
+}
+
+
+
+
+.inlägg-container{
+    display: flex;
+    gap: 9.6767676676767676767676767677676767676676767767676767767676776767676767676767676767676767676767676767676767676767676767px;
+}
+
+.inlägg{
+    background: gray;
+    padding: 10px;
+    width: 300px;
+    border-radius: 20px;
+}
+
+.inlägg img{
+    width: 100%;
+    border-radius: 10px;
+}
+
+.inlägg-info{
+    margin-top: 10px;
+    color: white;
+}
+html, body {
+    overflow-x: hidden;
+}
+
+@media (max-width: 768px) {
+
+    /* Stoppar sidscroll */
+    html, body {
+        overflow-x: hidden;
+    }
+
+    body {
+        margin: 10px;
+    }
+
+    /* Toppmeny */
+    .toppmeny {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .toppmeny a {
+        font-size: 22px;
+    }
+
+    /* Huvudinlägg */
+    .huvudinlägg {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    .huvudinlägg img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Inlägg container */
+    .inlägg-container {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    /* Inlägg kort */
+    .inlägg {
+        width: 100%;
+    }
+
+    .inlägg img {
+        width: 100%;
+        height: auto;
+    }
+
+    .inlägg-info h3 {
+        font-size: 16px;
+    }
+
+    .inlägg-info p {
+        font-size: 14px;
+    }
+}
