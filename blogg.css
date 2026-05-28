@@ -70,7 +70,7 @@ html, body {
 
 @media (max-width: 768px) {
 
-    /* Stoppar sidscroll */
+  
     html, body {
         overflow-x: hidden;
     }
@@ -79,7 +79,7 @@ html, body {
         margin: 10px;
     }
 
-    /* Toppmeny */
+    
     .toppmeny {
         flex-direction: column;
         align-items: center;
@@ -90,7 +90,7 @@ html, body {
         font-size: 22px;
     }
 
-    /* Huvudinlägg */
+    
     .huvudinlägg {
         grid-template-columns: 1fr;
         padding: 15px;
@@ -102,13 +102,13 @@ html, body {
         height: auto;
     }
 
-    /* Inlägg container */
+    
     .inlägg-container {
         flex-wrap: wrap;
         gap: 10px;
     }
 
-    /* Inlägg kort */
+   
     .inlägg {
         width: 100%;
     }
